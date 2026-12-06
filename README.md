@@ -1,5 +1,10 @@
 # hnscrcpy
 
+> [!IMPORTANT]
+> **本仓库已停止维护，请使用全新项目 👉 [uniscrcpy](https://github.com/taxiao213/uniscrcpy)**
+>
+> **uniscrcpy** 基于 hnscrcpy 打造，在保留原有能力的同时，全新支持 **Android、iOS、鸿蒙（HarmonyOS）** 三大平台投屏远控。
+
 鸿蒙 NEXT（HarmonyOS NEXT）投屏远控桌面工具 —— 类似 scrcpy 的体验：
 打开即用，无需安装 Java / hdc / 任何环境，即可将设备屏幕实时镜像到
 Windows / macOS / Linux 窗口，并用键鼠远程操作。
